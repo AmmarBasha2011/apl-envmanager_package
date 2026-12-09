@@ -1,20 +1,20 @@
 {
-  "name": "envmanager_package",
-  "package": "envmanager-package",
-  "version": "1.0.0",
-  "title": "مكتبة envmanager_package — مكتبة envmanager للغة APL للغة APL",
-  "description": "مكتبة envmanager للغة APL. كلمات عربية للغة APL تلف حزمة envmanager.",
-  "entry": "envmanager_package_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "envmanager-package"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "envmanager_package"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-envmanager_package"
+ "name": "envmanager_package",
+ "package": "envmanager-package",
+ "version": "1.0.0",
+ "title": "مكتبة envmanager_package للغة APL",
+ "description": "مكتبة envmanager للغة APL. كلمات عربية للغة APL تلف حزمة envmanager.",
+ "entry": "envmanager_package_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "envmanager-package"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "envmanager_package"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-envmanager_package"
 }
