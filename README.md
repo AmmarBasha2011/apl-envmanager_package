@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة envmanager_package للغة APL
 
 مكتبة envmanager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `envmanager`.
